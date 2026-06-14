@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experience Doha's premier waterfront dining at Waterfront Garden. Open 24/7 at Lusail Waterfront Hotel. Savor artisanal breakfast, brunch, specialty coffee, and desserts by the Arabian Gulf. Book your table.">
+    <meta name="keywords" content="waterfront restaurant Doha, best outdoor dining Lusail, luxury cafe Doha, Waterfront Garden Lusail, 24-hour restaurant Doha, family-friendly dining Qatar">
+    <meta name="author" content="Waterfront Garden">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="Waterfront Garden | 24/7 Luxury Dining at Lusail Waterfront Hotel, Doha">
+    <meta property="og:description" content="Nestled along the Lusail shore, enjoy ocean-view outdoor terrace seating, gourmet desserts, specialty brews, and 24/7 hospitality.">
+    <meta property="og:image" content="assets/images/waterfront_shisha.jpg">
+    <meta property="og:url" content="https://www.waterfrontgarden.qa">
+    <meta property="og:type" content="website">
+
+    <title>Waterfront Garden | 24/7 Luxury Dining at Lusail Waterfront Hotel, Doha</title>
+    
+    <!-- Google Fonts: Cormorant Garamond (Elegant Serif) & Plus Jakarta Sans (Modern Sans-Serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Floating Sticky Top Bar -->
+    <div class="top-announcement-bar" id="announcement-bar">
+        <div class="announcement-content">
+            <span><i class="fa-solid fa-sparkles"></i> Open 24 Hours</span>
+            <span class="separator">|</span>
+            <span><i class="fa-solid fa-water"></i> Waterfront Terrace Seating</span>
+            <span class="separator">|</span>
+            <span><i class="fa-solid fa-phone"></i> Call +974 6678 4622</span>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="main-header" id="header">
+        <div class="header-container">
+            <a href="#" class="brand-logo" id="logo-link" aria-label="Waterfront Garden Homepage">
+                <span class="brand-title">WATERFRONT GARDEN</span>
+                <span class="brand-subtitle">LUSAIL WATERFRONT HOTEL</span>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="desktop-nav" aria-label="Main Navigation">
+                <a href="#about" class="nav-link">Our Story</a>
+                <a href="#experience" class="nav-link">The Experience</a>
+                <a href="#menu" class="nav-link">Menus</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#contact" class="nav-link">Find Us</a>
+                <a href="#reservations" class="btn-cta btn-nav-reserve">Book a Table</a>
+            </nav>
+
+            <!-- Mobile Navigation Toggle -->
+            <button class="mobile-menu-toggle" id="menu-toggle-btn" aria-label="Open navigation menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Overlay Navigation -->
+    <div class="mobile-nav-overlay" id="mobile-nav-menu" aria-hidden="true">
+        <button class="close-overlay-btn" id="close-overlay-btn" aria-label="Close navigation menu">&times;</button>
+        <nav class="mobile-nav-links" aria-label="Mobile Navigation Menu">
+            <a href="#" class="mobile-logo">
+                <span class="brand-title">WATERFRONT GARDEN</span>
+                <span class="brand-subtitle">DOHA, QATAR</span>
+            </a>
+            <a href="#about" class="mobile-nav-link">Our Story</a>
+            <a href="#experience" class="mobile-nav-link">The Experience</a>
+            <a href="#menu" class="mobile-nav-link">Menus</a>
+            <a href="#gallery" class="mobile-nav-link">Gallery</a>
+            <a href="#contact" class="mobile-nav-link">Find Us</a>
+            <a href="#reservations" class="btn-cta btn-mobile-reserve">Book a Table</a>
+            
+            <div class="mobile-nav-footer">
+                <p><i class="fa-solid fa-phone"></i> +974 6678 4622</p>
+                <p><i class="fa-solid fa-clock"></i> Open 24/7</p>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero" style="background-image: linear-gradient(to bottom, rgba(10, 42, 27, 0.4), rgba(10, 42, 27, 0.85)), url('assets/images/waterfront_shisha.jpg');">
+        <div class="hero-content text-center">
+            <div class="hero-badge reveal-fade"><i class="fa-solid fa-anchor"></i> Premium Seaside Sanctuary</div>
+            <h1 class="hero-title reveal-fade">Where the Azure Waves Meet Lush Garden Luxury</h1>
+            <p class="hero-subtitle reveal-fade">Nestled along the Lusail shore, Waterfront Garden offers an exquisite 24-hour escape. Indulge in artisanal culinary creations, specialty coffees, and panoramic ocean vistas.</p>
+            <div class="hero-actions reveal-fade">
+                <a href="#reservations" class="btn-cta btn-primary">Reserve a Table</a>
+                <a href="#menu" class="btn-cta btn-secondary">Explore the Menu</a>
+            </div>
+        </div>
+
+        <!-- Floating Usps Bar -->
+        <div class="floating-usps-bar reveal-fade">
+            <div class="usp-item">
+                <span class="usp-icon"><i class="fa-solid fa-water"></i></span>
+                <span class="usp-text">Waterfront Location</span>
+            </div>
+            <div class="usp-item">
+                <span class="usp-icon"><i class="fa-solid fa-clock"></i></span>
+                <span class="usp-text">Open 24/7</span>
+            </div>
+            <div class="usp-item">
+                <span class="usp-icon"><i class="fa-solid fa-tree"></i></span>
+                <span class="usp-text">Outdoor Seating</span>
+            </div>
+            <div class="usp-item">
+                <span class="usp-icon"><i class="fa-solid fa-mug-hot"></i></span>
+                <span class="usp-text">Artisanal Coffee & Tea</span>
+            </div>
+            <div class="usp-item">
+                <span class="usp-icon"><i class="fa-solid fa-car"></i></span>
+                <span class="usp-text">Drive-Through & Takeaway</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Container -->
+    <main>
+        
+        <!-- About Us Section -->
+        <section class="about-section section-padding" id="about">
+            <div class="container">
+                <div class="grid-2-col align-center">
+                    <div class="about-image-container reveal-fade">
+                        <img src="assets/images/table_spread.jpg" alt="Rich table spread of Waterfront Garden signature dishes, kebabs, and salads" class="about-img main-border-radius">
+                        <div class="about-img-accent-card glass-panel">
+                            <h3>3.8 <i class="fa-solid fa-star text-gold"></i></h3>
+                            <p>50+ Google Reviews</p>
+                        </div>
+                    </div>
+                    <div class="about-text-content reveal-fade">
+                        <span class="section-tag">Our Philosophy</span>
+                        <h2 class="section-title">An Oasis of Tranquility in the Heart of Lusail</h2>
+                        <p class="section-paragraph">At Waterfront Garden, we believe dining is more than a meal—it is an escape. Located at the prestigious Lusail Waterfront Hotel in Doha, we have created a sanctuary where the soothing rhythm of the sea meets the lush tranquility of an urban garden.</p>
+                        <p class="section-paragraph">Whether you are welcoming the sunrise with a freshly roasted specialty coffee, gathering with family on our sun-drenched outdoor terrace, or indulging in a late-night dessert under the stars, our doors are open to you 24 hours a day. We combine Qatar's warm, legendary hospitality with a modern, cozy atmosphere, providing a memorable setting for locals, tourists, and business guests alike.</p>
+                        
+                        <!-- Mini Amenities Grid -->
+                        <div class="amenities-grid">
+                            <div class="amenity-item">
+                                <i class="fa-solid fa-check-double text-gold"></i>
+                                <span>100% Halal Kitchen</span>
+                            </div>
+                            <div class="amenity-item">
+                                <i class="fa-solid fa-child text-gold"></i>
+                                <span>Family-Friendly</span>
+                            </div>
+                            <div class="amenity-item">
+                                <i class="fa-solid fa-wheelchair text-gold"></i>
+                                <span>Wheelchair Accessible</span>
+                            </div>
+                            <div class="amenity-item">
+                                <i class="fa-solid fa-square-parking text-gold"></i>
+                                <span>Free Valet & Parking</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Dining Experience -->
+        <section class="experience-section section-padding bg-dark-secondary" id="experience">
+            <div class="container">
+                <div class="section-header text-center reveal-fade">
+                    <span class="section-tag">Sensory Escapes</span>
+                    <h2 class="section-title">Crafted for Every Moment</h2>
+                    <p class="section-desc">Experience three distinct modes of luxury hospitality tailored to your mood and schedule.</p>
+                </div>
+                
+                <div class="grid-3-col reveal-fade">
+                    <!-- Experience Card 1: Outdoor Terrace -->
+                    <div class="experience-card glass-panel text-center">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/waterfront_shisha.jpg" alt="Seaside outdoor terrace seating at dusk" class="card-img">
+                        </div>
+                        <div class="card-info">
+                            <span class="card-icon"><i class="fa-solid fa-water"></i></span>
+                            <h3>The Waterfront Terrace</h3>
+                            <p>Feel the refreshing sea breeze of the Arabian Gulf. Perfect for scenic weekend brunches, romantic sunset dinners, or late-night conversations under the glowing Lusail lights.</p>
+                        </div>
+                    </div>
+
+                    <!-- Experience Card 2: Indoor Greenery -->
+                    <div class="experience-card glass-panel text-center">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/coffee_pastry.jpg" alt="Quiet cozy indoor coffee setup with sweet pastries" class="card-img">
+                        </div>
+                        <div class="card-info">
+                            <span class="card-icon"><i class="fa-solid fa-mug-hot"></i></span>
+                            <h3>The Botanical Conservatory</h3>
+                            <p>A cozy, quiet, and trendy indoor space adorned with cascading plants, comfortable velvet seating, and floor-to-ceiling glass windows. Ideal for business briefs, quiet remote work, or morning coffee.</p>
+                        </div>
+                    </div>
+
+                    <!-- Experience Card 3: Convenience & Care -->
+                    <div class="experience-card glass-panel text-center">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/dish_liver.jpg" alt="Savory liver dish in warm buffet tray representing drive-through service" class="card-img">
+                        </div>
+                        <div class="card-info">
+                            <span class="card-icon"><i class="fa-solid fa-car"></i></span>
+                            <h3>Convenience & Comfort</h3>
+                            <p>On the go? Enjoy the Waterfront Garden experience from your car. Our premium 24/7 drive-through lane and express takeaway packaging bring gourmet perfection straight to you.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Highlights (Interactive Tabs) -->
+        <section class="menu-section section-padding" id="menu">
+            <div class="container">
+                <div class="section-header text-center reveal-fade">
+                    <span class="section-tag">A Culinary Masterpiece</span>
+                    <h2 class="section-title">The Culinary Highlights</h2>
+                    <p class="section-desc">Handcrafted flavors curated by our culinary team, featuring halal premium cuts and exquisite mocktails available all day and night.</p>
+                </div>
+
+                <!-- Menu Tab Toggles -->
+                <div class="menu-tab-toggles text-center reveal-fade">
+                    <button class="tab-btn active" data-tab="tab-brunch">Breakfast & Brunch</button>
+                    <button class="tab-btn" data-tab="tab-mains">Lunch & Dinner</button>
+                    <button class="tab-btn" data-tab="tab-desserts">Drinks & Desserts</button>
+                </div>
+
+                <!-- Menu Tab Panels -->
+                <div class="menu-tab-panels reveal-fade">
+                    
+                    <!-- Panel 1: Breakfast & Brunch -->
+                    <div class="tab-panel active" id="tab-brunch">
+                        <p class="panel-intro text-center">Start your morning—or satisfy your midnight cravings—with our breakfast classics, served 24 hours a day.</p>
+                        <div class="menu-grid">
+                            <!-- Item 1 -->
+                            <div class="menu-item-card glass-panel">
+                                <div class="menu-item-details">
+                                    <div class="menu-item-header">
+                                        <h4>Garden Shakshuka</h4>
+                                        <span class="price">QAR 65</span>
+                                    </div>
+                                    <p class="desc">Poached farm-fresh eggs in a rich, spiced tomato and red pepper reduction, crumbled feta, micro-herbs, served with warm house-baked sourdough.</p>
+                                    <span class="badge-item"><i class="fa-solid fa-leaf text-gold"></i> Signature Vegetarian</span>
+                                </div>
+                            </div>
+                            <!-- Item 2 -->
+                            <div class="menu-item-card glass-panel">
+                                <div class="menu-item-details">
+                                    <div class="menu-item-header">
+                                        <h4>Saffron Benedict</h4>
+                                        <span class="price">QAR 78</span>
+                                    </div>
+                                    <p class="desc">Soft poached eggs, toasted brioche, sautéed spinach, smoked turkey ham, drizzled with a decadent local saffron-infused hollandaise sauce.</p>
+                                    <span class="badge-item"><i class="fa-solid fa-crown text-gold"></i> Guest Favorite</span>
+                                </div>
+                            </div>
+                            <!-- Item 3 -->
+                            <div class="menu-item-card glass-panel">
+                                <div class="menu-item-details">
+                                    <div class="menu-item-header">
+                                        <h4>Avocado & Sea-Salt Tartine</h4>
+                                        <span class="price">QAR 68</span>
+                                    </div>
+                                    <p class="desc">Whipped avocado, heirloom tomatoes, pickled radishes, pumpkin seeds, and a drizzle of local wild honey on toasted artisanal multigrain bread.</p>
+                                    <span class="badge-item"><i class="fa-solid fa-circle-h text-gold"></i> Halal Sourced</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Panel 2: Lunch & Dinner -->
+                    <div class="tab-panel" id="tab-mains">
+                        <p class="panel-intro text-center">From light coastal salads to hearty mains, our lunch and dinner selections celebrate rich, vibrant flavors.</p>
+                        <div class="menu-grid">
+                            <!-- Item 1 -->
+                            <div class="menu-item-card glass-panel">
+                                <div class="menu-item-details">
+                                    <div class="menu-item-header">
+                                        <h4>Pistachio-Crusted Lamb Chops</h4>
+                                        <span class="price">QAR 185</span>
+                                    </div>
+                                    <p class="desc">Tender, flame-grilled Qatari lamb chops with a crushed pistachio crust, served over a creamy sweet potato purée and charred asparagus.</p>
+                                    <span class="badge-item"><i class="fa-solid fa-fire text-gold"></i> Flame-Grilled</span>
+                                </div>
+                            </div>
+                            <!-- Item 2 -->
+                            <div class="menu-item-card glass-panel">
+                                <div class="menu-item-details">
+                                    <div class="menu-item-header">
+                                        <h4>Pan-Seared Seabass</h4>
+                                        <span class="price">QAR 160</span>
+                                    </div>
+                                    <p class="desc">Freshly caught local seabass, lemon-herb emulsion, roasted baby potatoes, and a crisp wild arugula salad overlooking the sea.</p>
+                                    <span class="badge-item"><i class="fa-solid fa-water text-gold"></i> Coastal Catch</span>
+                                </div>
+                            </div>
+                            <!-- Item 3 -->
+                            <div class="menu-item-card glass-panel">
+                                <div class="menu-item-details">
+                                    <div class="menu-item-header">
+                                        <h4>Truffle Wild Mushroom Fettuccine</h4>
+                                        <span class="price">QAR 95</span>
+                                    </div>
+                                    <p class="desc">Homemade fettuccine tossed in a rich black truffle paste, forest mushrooms, Parmigiano-Reggiano, topped with fresh chives.</p>
+                                    <span class="badge-item"><i class="fa-solid fa-circle-check text-gold"></i> Halal Certified</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Panel 3: Drinks & Desserts -->
+                    <div class="tab-panel" id="tab-desserts">
+                        <p class="panel-intro text-center">Indulge in our famous pastry selection, specialty coffees, and refreshing botanical mocktails.</p>
+                        <div class="menu-grid">
+                            <!-- Item 1 -->
+                            <div class="menu-item-card glass-panel">
+                                <div class="menu-item-details">
+                                    <div class="menu-item-header">
+                                        <h4>Rose & Cardamom Tres Leches</h4>
+                                        <span class="price">QAR 48</span>
+                                    </div>
+                                    <p class="desc">A luxurious sponge cake soaked in sweet cardamom milk, topped with velvet rose-water whipped cream and edible organic rose petals.</p>
+                                    <span class="badge-item"><i class="fa-solid fa-star text-gold"></i> Signature Dessert</span>
+                                </div>
+                            </div>
+                            <!-- Item 2 -->
+                            <div class="menu-item-card glass-panel">
+                                <div class="menu-item-details">
+                                    <div class="menu-item-header">
+                                        <h4>Lusail Sunset Mocktail</h4>
+                                        <span class="price">QAR 35</span>
+                                    </div>
+                                    <p class="desc">A refreshing blend of fresh passion fruit, fresh mint leaves, lime juice, and a splash of organic hibiscus tea, layered to resemble the Arabian sunset.</p>
+                                    <span class="badge-item"><i class="fa-solid fa-glass-water text-gold"></i> Botanical Brew</span>
+                                </div>
+                            </div>
+                            <!-- Item 3 -->
+                            <div class="menu-item-card glass-panel">
+                                <div class="menu-item-details">
+                                    <div class="menu-item-header">
+                                        <h4>Signature Pistachio Affogato</h4>
+                                        <span class="price">QAR 42</span>
+                                    </div>
+                                    <p class="desc">A scoop of artisanal double-vanilla bean gelato drowned in a hot shot of single-origin espresso and finished with a rich house-made pistachio cream drizzle.</p>
+                                    <span class="badge-item"><i class="fa-solid fa-mug-hot text-gold"></i> Specialty Roast</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-cta text-center reveal-fade">
+                    <p class="menu-pricing-disclaimer">Price Range: QAR 50–300 per person | All items are 100% Halal</p>
+                    <a href="#reservations" class="btn-cta btn-primary">Book a Table & Taste</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservations Section -->
+        <section class="reservations-section section-padding bg-dark-secondary" id="reservations">
+            <div class="container">
+                <div class="grid-2-col align-center">
+                    
+                    <div class="reservation-text-side reveal-fade">
+                        <span class="section-tag">Seamless Booking</span>
+                        <h2 class="section-title">Secure Your Table by the Shore</h2>
+                        <p class="section-paragraph">Experience unmatched convenience with our instantaneous dining reservation system. Whether you desire a breezy table on our waterfront terrace, a quiet botanical alcove for business, or space for a family dinner, lock in your reservation below.</p>
+                        <p class="section-paragraph">For groups larger than 10, or special customized event inquiries, please contact our guest relation services directly.</p>
+                        
+                        <div class="contact-card glass-panel">
+                            <div class="contact-card-item">
+                                <span class="contact-icon"><i class="fa-solid fa-phone"></i></span>
+                                <div>
+                                    <h4>Call Direct</h4>
+                                    <p class="text-gold">+974 6678 4622</p>
+                                </div>
+                            </div>
+                            <div class="contact-card-item">
+                                <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+                                <div>
+                                    <h4>Email Inquiry</h4>
+                                    <p>hello@waterfrontgarden.qa</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Reservation Form -->
+                    <div class="reservation-form-side reveal-fade" id="reservation-form-container">
+                        <div class="form-wrapper glass-panel">
+                            <h3>Book Your Experience</h3>
+                            <p class="form-subtitle">Fill in the details below for instant confirmation.</p>
+                            
+                            <form id="booking-form" novalidate>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="booking-name">Full Name *</label>
+                                        <input type="text" id="booking-name" required placeholder="John Doe">
+                                        <span class="error-msg" id="name-error">Please enter your name</span>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="booking-phone">Phone Number *</label>
+                                        <input type="tel" id="booking-phone" required placeholder="+974 6678 4622">
+                                        <span class="error-msg" id="phone-error">Please enter a valid phone number</span>
+                                    </div>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="booking-guests">Number of Guests *</label>
+                                        <select id="booking-guests" required>
+                                            <option value="" disabled selected>Select guests</option>
+                                            <option value="1">1 Guest</option>
+                                            <option value="2">2 Guests</option>
+                                            <option value="3">3 Guests</option>
+                                            <option value="4">4 Guests</option>
+                                            <option value="5">5 Guests</option>
+                                            <option value="6">6 Guests</option>
+                                            <option value="7">7 Guests</option>
+                                            <option value="8">8 Guests</option>
+                                            <option value="9">9 Guests</option>
+                                            <option value="10+">10+ Guests (Group)</option>
+                                        </select>
+                                        <span class="error-msg" id="guests-error">Please select number of guests</span>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="booking-seating">Seating Preference</label>
+                                        <select id="booking-seating">
+                                            <option value="no-preference">No Preference</option>
+                                            <option value="terrace">Waterfront Outdoor Terrace</option>
+                                            <option value="greenery">Indoor Botanical Conservatory</option>
+                                            <option value="quiet">Quiet Business Corner</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="booking-date">Select Date *</label>
+                                        <input type="date" id="booking-date" required>
+                                        <span class="error-msg" id="date-error">Please select a future date</span>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="booking-time">Select Time *</label>
+                                        <input type="time" id="booking-time" required>
+                                        <span class="error-msg" id="time-error">Please select a time</span>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="booking-notes">Special Requests or Occasion</label>
+                                    <textarea id="booking-notes" rows="3" placeholder="Birthday, anniversary, wheelchair access requirements, etc..."></textarea>
+                                </div>
+
+                                <button type="submit" class="btn-cta btn-primary btn-block" id="btn-submit-booking">
+                                    <span>Confirm Table Reservation</span>
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Reviews -->
+        <section class="reviews-section section-padding" id="reviews">
+            <div class="container">
+                <div class="section-header text-center reveal-fade">
+                    <span class="section-tag">Guest Testimonials</span>
+                    <h2 class="section-title">Loved by Locals & Travelers</h2>
+                    <p class="section-desc">We pride ourselves on cozy spaces, pristine waterfront atmosphere, and 24/7 service.</p>
+                </div>
+
+                <!-- Review Carousel container -->
+                <div class="carousel-container reveal-fade">
+                    <div class="reviews-carousel" id="reviews-carousel">
+                        
+                        <!-- Slide 1 -->
+                        <div class="review-slide active">
+                            <div class="rating-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <blockquote class="review-quote">
+                                "The best late-night spot in Doha! Being open 24 hours is a game changer. The Rose Tres Leches is absolutely out of this world, and sitting right next to the water at 2 AM with a hot coffee is pure bliss."
+                            </blockquote>
+                            <cite class="review-author">— Sarah M. (Local Guide)</cite>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="review-slide">
+                            <div class="rating-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                            <blockquote class="review-quote">
+                                "Beautiful view of the marina and very quiet during the morning. I used the indoor space to work for a few hours. The Wi-Fi is fast, the coffee is top-tier, and parking at the hotel is extremely easy."
+                            </blockquote>
+                            <cite class="review-author">— David K. (Business Traveler)</cite>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="review-slide">
+                            <div class="rating-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <blockquote class="review-quote">
+                                "Perfect family dinner. The outdoor seating is spacious, safe for children, and wheelchair accessible for my grandmother. The staff went above and beyond to make us feel welcome."
+                            </blockquote>
+                            <cite class="review-author">— The Al-Thani Family</cite>
+                        </div>
+
+                    </div>
+
+                    <!-- Carousel Controls -->
+                    <div class="carousel-controls">
+                        <button class="carousel-control-btn prev" id="carousel-prev" aria-label="Previous Review"><i class="fa-solid fa-chevron-left"></i></button>
+                        <div class="carousel-dots" id="carousel-dots">
+                            <span class="dot active" data-index="0"></span>
+                            <span class="dot" data-index="1"></span>
+                            <span class="dot" data-index="2"></span>
+                        </div>
+                        <button class="carousel-control-btn next" id="carousel-next" aria-label="Next Review"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section class="gallery-section section-padding bg-dark-secondary" id="gallery">
+            <div class="container">
+                <div class="section-header text-center reveal-fade">
+                    <span class="section-tag">Visual Diary</span>
+                    <h2 class="section-title">A Glimpse of the Garden</h2>
+                    <p class="section-desc">Take a visual stroll through our dishes, refreshing mocktails, and coastal lounge atmosphere.</p>
+                </div>
+
+                <div class="gallery-grid reveal-fade">
+                    <!-- Photo 1: Waterfront Shisha Night View -->
+                    <a href="assets/images/waterfront_shisha.jpg" target="_blank" class="gallery-item-wrapper" aria-label="View: Seaside Shisha & Marina Bridge at night">
+                        <img src="assets/images/waterfront_shisha.jpg" alt="Waterfront Garden seaside view at night with shisha and the Lusail bridge in background" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                            <span class="gallery-caption">Marina Views & Evening Shisha</span>
+                        </div>
+                    </a>
+
+                    <!-- Photo 2: Grand Table Spread -->
+                    <a href="assets/images/table_spread.jpg" target="_blank" class="gallery-item-wrapper" aria-label="View: Feast table spread with kebabs and fresh watermelon">
+                        <img src="assets/images/table_spread.jpg" alt="Grand dining table with kebabs, dips, flatbread and fresh watermelon at Waterfront Garden" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                            <span class="gallery-caption">The Grand Dining Table</span>
+                        </div>
+                    </a>
+
+                    <!-- Photo 3: Pineapple Mocktail -->
+                    <a href="assets/images/pineapple_mocktail.jpg" target="_blank" class="gallery-item-wrapper" aria-label="View: Tropical pineapple mocktail with pink umbrella">
+                        <img src="assets/images/pineapple_mocktail.jpg" alt="Artisanal tropical pineapple mocktail with decorative umbrella at Waterfront Garden" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                            <span class="gallery-caption">Signature Sunset Mocktail</span>
+                        </div>
+                    </a>
+
+                    <!-- Photo 4: Coffee & Pastry -->
+                    <a href="assets/images/coffee_pastry.jpg" target="_blank" class="gallery-item-wrapper" aria-label="View: Specialty latte with baked cookies and pastries">
+                        <img src="assets/images/coffee_pastry.jpg" alt="Specialty cappuccino with latte art alongside freshly baked cookies at Waterfront Garden" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                            <span class="gallery-caption">Artisanal Coffee & Pastry</span>
+                        </div>
+                    </a>
+
+                    <!-- Photo 5: Sautéed Liver Dish -->
+                    <a href="assets/images/dish_liver.jpg" target="_blank" class="gallery-item-wrapper" aria-label="View: Sautéed liver with lemon slices in serving bowl">
+                        <img src="assets/images/dish_liver.jpg" alt="Sautéed liver with lemon slices served in a classic metal bowl" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                            <span class="gallery-caption">Sautéed House Specialties</span>
+                        </div>
+                    </a>
+
+                    <!-- Photo 6: Fresh Salad Chafing Dish -->
+                    <a href="assets/images/salad_chafing.jpg" target="_blank" class="gallery-item-wrapper" aria-label="View: Fresh garden salad with lettuce and toppings in chafing dish">
+                        <img src="assets/images/salad_chafing.jpg" alt="Fresh garden salad with lettuce, cashews and citrus served in a chafing dish at Waterfront Garden" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                            <span class="gallery-caption">Garden Fresh Salads</span>
+                        </div>
+                    </a>
+
+                    <!-- Photo 7: Pastry & Bread Display Stand -->
+                    <a href="assets/images/pastry_display.jpg" target="_blank" class="gallery-item-wrapper" aria-label="View: Two-tier pastry and bread display stand">
+                        <img src="assets/images/pastry_display.jpg" alt="Two-tier display stand filled with freshly baked pastries and breads at Waterfront Garden buffet" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                            <span class="gallery-caption">Freshly Baked Pastries & Breads</span>
+                        </div>
+                    </a>
+
+                    <!-- Photo 8: Spice / Dip Bowl -->
+                    <a href="assets/images/spice_bowl.jpg" target="_blank" class="gallery-item-wrapper" aria-label="View: Aromatic spice or dip mixture served in chafing bowl">
+                        <img src="assets/images/spice_bowl.jpg" alt="Aromatic blended dip or spice mixture being served from a gold-rimmed chafing dish" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                            <span class="gallery-caption">Aromatic Signature Blends</span>
+                        </div>
+                    </a>
+
+                    <!-- Photo 9: Artisan White Flatbread -->
+                    <a href="assets/images/white_flatbread.jpg" target="_blank" class="gallery-item-wrapper" aria-label="View: Artisan white flatbread topped with black sesame seeds">
+                        <img src="assets/images/white_flatbread.jpg" alt="Artisan oven-baked white flatbread with black sesame seeds on a white plate" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                            <span class="gallery-caption">House-Baked Artisan Flatbread</span>
+                        </div>
+                    </a>
+
+                    <!-- Photo 10: Breaded Chicken Cutlets -->
+                    <a href="assets/images/breaded_cutlets.jpg" target="_blank" class="gallery-item-wrapper" aria-label="View: Golden breaded cutlets with coleslaw and tea">
+                        <img src="assets/images/breaded_cutlets.jpg" alt="Crispy golden breaded chicken cutlets with red cabbage coleslaw and a cup of hot tea" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                            <span class="gallery-caption">Crispy Golden Cutlets</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Location Section -->
+        <section class="contact-section section-padding" id="contact">
+            <div class="container">
+                <div class="grid-2-col">
+                    
+                    <div class="contact-details-side reveal-fade">
+                        <span class="section-tag">Convenience & Location</span>
+                        <h2 class="section-title">Find Your Sanctuary</h2>
+                        <p class="section-paragraph">Located inside the tranquil, luxurious Lusail Waterfront Hotel. We are open 24 hours a day, providing you with continuous access to Doha's finest coastal experience.</p>
+                        
+                        <ul class="contact-info-list">
+                            <li>
+                                <span class="list-icon"><i class="fa-solid fa-location-dot"></i></span>
+                                <div>
+                                    <strong>Address</strong>
+                                    <p>Lusail Waterfront Hotel, Marina Road, Lusail Marina, Doha, Qatar</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="list-icon"><i class="fa-solid fa-clock"></i></span>
+                                <div>
+                                    <strong>Hours of Operation</strong>
+                                    <p>Open 24 Hours, 7 Days a week (Including Public Holidays)</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="list-icon"><i class="fa-solid fa-square-parking"></i></span>
+                                <div>
+                                    <strong>Parking & Accessibility</strong>
+                                    <p>Complimentary hotel valet parking & free secure self-parking underground. Full wheelchair accessibility ramps and spacious elevators.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="list-icon"><i class="fa-solid fa-route"></i></span>
+                                <div>
+                                    <strong>Drive-Through Instructions</strong>
+                                    <p>Take the slip-road towards the main valet, turn right at the garden gates, and proceed to the dedicated contact-free drive-through window.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="contact-map-side reveal-fade">
+                        <!-- Real Google Maps Embed — Waterfront Garden, Lusail -->
+                        <div class="real-map-container main-border-radius">
+                            <iframe
+                                title="Waterfront Garden Location — Building 22, Street 70, Lusail, Qatar"
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3606.8949338264244!2d51.48960687536244!3d25.408584977531934!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45d8db60d4f0bb%3A0x1aa6f96cc9f7b67!2sWaterfront%20Garden!5e0!3m2!1sen!2sqa!4v1749810000000!5m2!1sen!2sqa"
+                                width="100%"
+                                height="420"
+                                style="border:0; display:block; border-radius: 12px;"
+                                allowfullscreen=""
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                            <!-- Directions button overlay -->
+                            <div class="map-directions-bar">
+                                <div class="map-loc-label">
+                                    <i class="fa-solid fa-location-dot text-gold"></i>
+                                    <span>Building 22, Street 70, Lusail, Qatar</span>
+                                </div>
+                                <a href="https://maps.google.com/?q=Waterfront+Garden+Lusail+Qatar" target="_blank" rel="noopener" class="btn-cta btn-primary btn-sm">
+                                    <i class="fa-solid fa-diamond-turn-right"></i> Get Directions
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top-grid">
+                <!-- Branding column -->
+                <div class="footer-col brand-col">
+                    <h3 class="footer-logo">WATERFRONT GARDEN</h3>
+                    <p class="footer-tagline">Where the cooling breeze of the Arabian Gulf meets lush botanical green. Your 24-hour sanctuary in Lusail.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://tiktok.com" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://tripadvisor.com" target="_blank" aria-label="TripAdvisor"><i class="fa-brands fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+
+                <!-- Navigation Links -->
+                <div class="footer-col links-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">Our Story</a></li>
+                        <li><a href="#experience">The Experience</a></li>
+                        <li><a href="#menu">Our Menus</a></li>
+                        <li><a href="#reservations">Reservations</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Find Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support/Specs Column -->
+                <div class="footer-col specs-col">
+                    <h4>Sanctuary Notes</h4>
+                    <ul class="footer-specs-list">
+                        <li><i class="fa-solid fa-circle-check text-gold"></i> 100% Halal Food Sourced</li>
+                        <li><i class="fa-solid fa-parking text-gold"></i> Free Valet & Hotel Parking</li>
+                        <li><i class="fa-solid fa-wifi text-gold"></i> High-Speed complimentary Wi-Fi</li>
+                        <li><i class="fa-solid fa-wheelchair text-gold"></i> Full Wheelchair Accessibility</li>
+                        <li><i class="fa-solid fa-mug-hot text-gold"></i> Specialty Cafe Bar</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Waterfront Garden. Located at Lusail Waterfront Hotel, Doha, Qatar. All rights reserved.</p>
+                <div class="footer-legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <span>•</span>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Success Modal -->
+    <div class="modal-overlay" id="success-modal" aria-hidden="true" role="dialog">
+        <div class="modal-content glass-panel text-center animate-zoom">
+            <div class="modal-success-icon"><i class="fa-solid fa-circle-check"></i></div>
+            <h2>Reservation Confirmed!</h2>
+            <p class="modal-modal-desc">Thank you, <strong id="modal-client-name">Guest</strong>. We have saved your table at the Waterfront Garden.</p>
+            
+            <div class="modal-receipt-card glass-panel">
+                <div class="receipt-row">
+                    <span>Date:</span>
+                    <strong id="modal-date">Saturday, June 13, 2026</strong>
+                </div>
+                <div class="receipt-row">
+                    <span>Time:</span>
+                    <strong id="modal-time">7:00 PM</strong>
+                </div>
+                <div class="receipt-row">
+                    <span>Guests:</span>
+                    <strong id="modal-guests">4 Guests</strong>
+                </div>
+                <div class="receipt-row">
+                    <span>Preferred Area:</span>
+                    <strong id="modal-seating">Outdoor Terrace</strong>
+                </div>
+            </div>
+            
+            <p class="sms-cue-text"><i class="fa-solid fa-message text-gold"></i> A confirmation SMS has been dispatched to <span id="modal-phone">+974 6678 4622</span>.</p>
+            <button class="btn-cta btn-primary btn-block" id="btn-open-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> Continue on WhatsApp
+            </button>
+            <button class="btn-cta btn-secondary btn-block" id="btn-close-modal">Back to Website</button>
+        </div>
+    </div>
+
+    <!-- Pinned Floating Mobile CTA Bar -->
+    <div class="mobile-sticky-cta-bar">
+        <a href="#reservations" class="sticky-cta-btn btn-reserve"><i class="fa-solid fa-calendar-check"></i> Book Table</a>
+        <a href="tel:+97466784622" class="sticky-cta-btn btn-call"><i class="fa-solid fa-phone"></i> Call Now</a>
+    </div>
+
+    <!-- JavaScript script -->
+    <script src="app.js"></script>
+</body>
+</html>
